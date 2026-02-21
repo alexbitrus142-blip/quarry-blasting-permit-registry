@@ -1,0 +1,1 @@
+# quarry-blasting-permit-registry
